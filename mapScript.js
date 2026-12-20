@@ -222,9 +222,9 @@ function capitalize(text) {
 
 // The three csv files written by build_points.py
 const POINT_FILES = [
-  "data/student_points.csv",
-  "data/staff_points.csv",
-  "data/faculty_points.csv"
+  "data/plotting_data/student_points.csv",
+  "data/plotting_data/staff_points.csv",
+  "data/plotting_data/faculty_points.csv"
 ];
 
 function plotPoints(url) {
