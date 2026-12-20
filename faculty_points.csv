@@ -1,521 +1,521 @@
-Id,Language,Latitude,Longitude
-3001,english,42.816539,-73.92925
-3001,german,42.81643,-73.929224
-3001,italian,42.816629,-73.92925
-3001,french,42.816423,-73.929225
-3001,polish,42.81655,-73.929312
-3006,english,42.81647,-73.929407
-3006,italian,42.816399,-73.929458
-3006,german,42.816378,-73.929326
-3006,french,42.816516,-73.929172
-3006,russian,42.816572,-73.929176
-3006,polish,42.816464,-73.929283
-3024,english,42.816608,-73.929255
-3024,russian,42.816591,-73.929182
-3024,german,42.816411,-73.929302
-3024,latvian,42.816545,-73.92917
-3024,albanian,42.816587,-73.929227
-3027,spanish,42.817348,-73.928615
-3027,english,42.817277,-73.928863
-3029,english,42.817335,-73.928036
-3029,french,42.817389,-73.928233
-3029,german,42.817321,-73.928118
-3029,russian,42.817171,-73.927943
-3029,latin,42.817362,-73.928011
-3030,french,42.816461,-73.92937
-3030,italian,42.816462,-73.929325
-3030,spanish,42.816481,-73.929185
-3030,chinese,42.816508,-73.929172
-3032,english,42.817495,-73.928744
-3032,bengali,42.817329,-73.928711
-3032,hindi,42.817298,-73.928725
-3032,marathi,42.817216,-73.928747
-3032,urdu,42.817351,-73.928605
-3032,sanskrit,42.817443,-73.928787
-3032,spanish,42.817436,-73.928602
-3033,english,42.816868,-73.927015
-3033,french,42.816909,-73.927126
-3035,english,42.817548,-73.928695
-3035,spanish,42.817407,-73.928582
-3035,japanese,42.817528,-73.928727
-3035,hindi,42.817357,-73.928698
-3035,marathi,42.817421,-73.928605
-3035,bengali,42.81745,-73.928699
-3035,sanskrit,42.817321,-73.92875
-3035,punjabi,42.817443,-73.92874
-3035,malayalam,42.817487,-73.928727
-3038,english,42.817364,-73.928864
-3038,turkish,42.817271,-73.928728
-3038,french,42.817483,-73.928667
-3039,english,42.81738,-73.928835
-3039,czech,42.817516,-73.92853
-3040,english,42.817427,-73.928004
-3040,german,42.817766,-73.927921
-3040,french,42.817598,-73.928219
-3040,swedish,42.817738,-73.927797
-3041,english,42.817408,-73.928765
-3041,farsi (persian),42.817514,-73.928756
-3041,french,42.817577,-73.928701
-3041,arabic,42.817351,-73.928759
-3042,danish,42.816809,-73.927108
-3042,english,42.816779,-73.926884
-3042,german,42.816921,-73.927068
-3043,english,42.817462,-73.928678
-3044,english,42.817031,-73.92763
-3044,italian,42.817062,-73.927179
-3044,spanish,42.817209,-73.927295
-3044,french,42.817066,-73.927015
-3044,english,42.817393,-73.92699
-3044,italian,42.817319,-73.927099
-3044,spanish,42.817365,-73.927041
-3044,french,42.817285,-73.926858
-3045,english,42.817323,-73.928741
-3045,spanish,42.817377,-73.92859
-3045,hebrew,42.81728,-73.928865
-3045,aramaic,42.8173,-73.928653
-3046,english,42.816968,-73.928205
-3046,dutch,42.816824,-73.928477
-3046,french,42.816793,-73.92807
-3046,spanish,42.816809,-73.927986
-3046,russian,42.816587,-73.928316
-3046,chinese,42.816907,-73.928049
-3048,english,42.817222,-73.927464
-3048,spanish,42.817133,-73.927369
-3048,english,42.817448,-73.927249
-3048,spanish,42.817447,-73.927248
-3049,english,42.816536,-73.929347
-3049,russian,42.816439,-73.929397
-3049,french,42.816594,-73.929358
-3049,english,42.81754,-73.928724
-3049,russian,42.817389,-73.928668
-3049,french,42.817231,-73.928745
-3050,english,42.817033,-73.927779
-3050,french,42.817425,-73.927491
-3050,english,42.8174,-73.928117
-3050,french,42.817272,-73.928304
-3051,english,42.817268,-73.926644
-3051,english,42.817148,-73.927272
-3051,english,42.817277,-73.926836
-3052,english,42.816652,-73.929193
-3052,spanish,42.816611,-73.929225
-3053,english,42.818251,-73.929743
-3053,german,42.818155,-73.9296
-3053,french,42.818142,-73.929698
-3053,italian,42.818298,-73.929738
-3053,dutch,42.818294,-73.929677
-3053,japanese,42.818191,-73.929853
-3053,hawaiian,42.818356,-73.929766
-3054,english,42.817385,-73.928266
-3054,spanish,42.817294,-73.928243
-3054,irish,42.817402,-73.92823
-3055,english,42.817297,-73.928663
-3055,french,42.817446,-73.928686
-3055,spanish,42.817528,-73.928681
-3056,english,42.81889,-73.929749
-3056,spanish,42.818981,-73.929721
-3056,german,42.819044,-73.929715
-3056,english,42.819187,-73.929887
-3056,spanish,42.819166,-73.93007
-3056,german,42.819088,-73.929808
-3057,english,42.816592,-73.929315
-3057,french,42.816404,-73.929436
-3057,tok pisin,42.816452,-73.929335
-3057,fijian,42.816591,-73.929271
-3057,english,42.815624,-73.928372
-3057,french,42.815769,-73.92847
-3057,tok pisin,42.815659,-73.928409
-3057,fijian,42.815683,-73.928361
-3058,english,42.817136,-73.92722
-3058,english,42.817513,-73.92792
-3058,english,42.81738,-73.927201
-3059,english,42.816406,-73.929477
-3059,french,42.816523,-73.929244
-3059,italian,42.816552,-73.929203
-3059,german,42.816639,-73.929104
-3059,latin,42.816491,-73.929233
-3059,spanish,42.81641,-73.929286
-3060,french,42.816548,-73.929337
-3060,german,42.816606,-73.929285
-3060,spanish,42.816396,-73.929248
-3060,swedish,42.816478,-73.929394
-3061,english,42.817465,-73.928554
-3061,german,42.817271,-73.928742
-3062,english,42.816828,-73.927194
-3062,french,42.816978,-73.927094
-3062,dutch,42.816778,-73.926809
-3062,hindi,42.816858,-73.927176
-3062,german,42.816874,-73.927091
-3062,sanskrit,42.816748,-73.92686
-3062,latin,42.816767,-73.926903
-3062,arabic,42.816771,-73.927012
-3062,farsi (persian),42.816767,-73.926902
-3062,ancient greek,42.816858,-73.926848
-3062,chinese (classical),42.816856,-73.926764
-3063,english,42.816636,-73.929133
-3063,turkish,42.81659,-73.929261
-3063,french,42.816614,-73.929178
-3063,german,42.816548,-73.929309
-3063,armenian,42.816443,-73.929407
-3063,ottoman,42.816639,-73.929219
-3063,kurdish,42.816458,-73.929302
-3063,english,42.816854,-73.928038
-3063,turkish,42.816887,-73.928049
-3063,french,42.816897,-73.928434
-3063,german,42.816918,-73.928176
-3063,armenian,42.816887,-73.928088
-3063,ottoman,42.816702,-73.928192
-3063,kurdish,42.816758,-73.928486
-3064,english,42.817048,-73.927527
-3064,spanish,42.817118,-73.92716
-3064,english,42.816417,-73.929418
-3064,spanish,42.816578,-73.929218
-3064,english,42.817702,-73.928029
-3064,spanish,42.817745,-73.927908
-3064,english,42.817329,-73.927953
-3064,spanish,42.817244,-73.928281
-3068,english,42.81732,-73.927724
-3068,german,42.817144,-73.927384
-3068,swedish,42.816991,-73.927353
-3068,polish,42.817218,-73.927789
-3070,english,42.81569,-73.928463
-3070,latin,42.815695,-73.928434
-3070,ancient greek,42.81574,-73.928477
-3070,french,42.81566,-73.928522
-3070,german,42.815743,-73.928496
-3070,italian,42.815694,-73.928331
-3071,english,42.817443,-73.928632
-3071,chinese,42.817436,-73.928624
-3071,japanese,42.81743,-73.928726
-3072,english,42.816837,-73.928094
-3073,english,42.816617,-73.929244
-3073,spanish,42.816561,-73.9293
-3073,portuguese (brazil),42.816703,-73.929296
-3073,french,42.816702,-73.929296
-3074,english,42.81653,-73.929302
-3074,chinese,42.816473,-73.929291
-3074,french,42.816588,-73.929309
-3074,korean,42.816402,-73.929499
-3074,japanese,42.816447,-73.929258
-3074,english,42.819958,-73.930301
-3074,chinese,42.819942,-73.930371
-3074,french,42.819867,-73.929916
-3074,korean,42.820229,-73.930489
-3074,japanese,42.820214,-73.930545
-3075,english,42.816421,-73.929245
-3075,english,42.817346,-73.928793
-3076,english,42.817227,-73.928759
-3076,french,42.817418,-73.928738
-3076,german,42.817253,-73.928796
-3077,english,42.81831,-73.930078
-3077,japanese,42.818516,-73.930108
-3078,english,42.817408,-73.928695
-3078,spanish,42.817443,-73.928622
-3078,portuguese,42.817473,-73.928713
-3078,quechua,42.817442,-73.928798
-3079,english,42.815698,-73.928262
-3079,german,42.815724,-73.928456
-3079,spanish,42.815741,-73.92844
-3079,french,42.815751,-73.928419
-3079,italian,42.815626,-73.928274
-3079,latin,42.815699,-73.928343
-3079,ancient greek,42.815641,-73.928429
-3079,greek,42.815687,-73.928538
-3081,english,42.818417,-73.929801
-3081,danish,42.818485,-73.930012
-3081,german,42.818368,-73.930366
-3084,english,42.816412,-73.929272
-3084,french,42.816558,-73.929305
-3084,german,42.816514,-73.929349
-3084,hebrew,42.81639,-73.929386
-3084,latin,42.816412,-73.92939
-3084,yiddish,42.816468,-73.929321
-3084,latvian,42.8166,-73.929285
-3085,english,42.817408,-73.928786
-3085,spanish,42.817451,-73.928698
-3085,portuguese,42.817271,-73.92871
-3085,french,42.817481,-73.928659
-3086,english,42.816982,-73.926851
-3086,french,42.817191,-73.927397
-3086,spanish,42.817168,-73.927573
-3086,italian,42.817014,-73.927257
-3086,american sign language,42.817059,-73.92756
-3086,english,42.816541,-73.929266
-3086,french,42.816588,-73.929335
-3086,spanish,42.816565,-73.929302
-3086,italian,42.81645,-73.929314
-3086,american sign language,42.816538,-73.929351
-3086,english,42.817332,-73.928743
-3086,french,42.817453,-73.92868
-3086,spanish,42.81728,-73.928917
-3086,italian,42.817401,-73.928789
-3086,american sign language,42.817335,-73.928626
-3086,english,42.818028,-73.928553
-3086,french,42.818269,-73.928689
-3086,spanish,42.818039,-73.928869
-3086,italian,42.817898,-73.928663
-3086,american sign language,42.817916,-73.929094
-3086,english,42.816868,-73.92825
-3086,french,42.81659,-73.928251
-3086,spanish,42.816852,-73.92808
-3086,italian,42.816807,-73.928066
-3086,american sign language,42.816593,-73.928112
-3089,english,42.817444,-73.928609
-3089,portuguese (brazil),42.817334,-73.928779
-3089,spanish,42.817564,-73.928632
-3089,korean,42.817456,-73.928578
-3090,english,42.820164,-73.930602
-3090,french,42.819933,-73.930113
-3091,english,42.817361,-73.926983
-3091,german,42.817408,-73.927253
-3091,french,42.817383,-73.92715
-3091,spanish,42.817284,-73.926876
-3091,japanese,42.81748,-73.9272
-3091,dutch,42.817409,-73.927086
-3092,english,42.816867,-73.9268
-3092,spanish,42.816967,-73.927072
-3092,chinese (mandarin),42.816879,-73.927021
-3160,dutch,42.817482,-73.927879
-3160,french,42.817755,-73.928165
-3160,english,42.81743,-73.927993
-3160,thai,42.817487,-73.927888
-3160,german,42.817513,-73.928017
-3165,english,42.816432,-73.929343
-3165,french,42.816565,-73.929361
-3165,german,42.81665,-73.929262
-3165,italian,42.816443,-73.929407
-3165,spanish,42.816424,-73.929381
-3165,latin,42.816426,-73.929231
-3165,ancient greek,42.816655,-73.929316
-3165,english,42.81568,-73.928504
-3165,french,42.815659,-73.928318
-3165,german,42.815698,-73.928409
-3165,italian,42.815625,-73.92839
-3165,spanish,42.815659,-73.928459
-3165,latin,42.815733,-73.928391
-3165,ancient greek,42.815677,-73.928373
-3174,english,42.817248,-73.928257
-3174,latin,42.81734,-73.927955
-3174,french,42.817338,-73.928169
-3174,spanish,42.817208,-73.927845
-3174,chinese,42.817241,-73.927918
-3174,italian,42.817414,-73.928264
-3179,hungarian,42.818435,-73.929575
-3179,english,42.818228,-73.929724
-3179,french,42.818459,-73.929475
-3180,french,42.818219,-73.92979
-3180,arabic,42.818387,-73.929743
-3180,turkish,42.818334,-73.929641
-3182,english,42.816781,-73.927328
-3182,french,42.817043,-73.927238
-3182,italian,42.81714,-73.927274
-3182,spanish,42.817015,-73.927003
-3192,chinese,42.816416,-73.929373
-3192,english,42.816563,-73.929384
-3197,korean,42.816569,-73.929283
-3197,spanish,42.816455,-73.929373
-3197,english,42.816633,-73.929276
-3197,portuguese,42.816462,-73.929317
-3197,nahuatl,42.816438,-73.929394
-3197,american sign language,42.816434,-73.929322
-3210,english,42.81648,-73.929346
-3210,chinese,42.816474,-73.929267
-3210,german,42.816467,-73.929339
-3210,french,42.816484,-73.929393
-3212,serer,42.816634,-73.929119
-3212,wolof,42.816634,-73.92919
-3212,french,42.816652,-73.929329
-3212,english,42.816433,-73.929427
-3212,arabic,42.81656,-73.929235
-3212,spanish,42.816562,-73.929389
-3231,french,42.816441,-73.929359
-3231,spanish,42.816628,-73.929308
-3241,english,42.816395,-73.929305
-3241,chinese,42.816638,-73.929148
-3241,french,42.816492,-73.929178
-3241,english,42.817517,-73.928626
-3241,chinese,42.817534,-73.928652
-3241,french,42.817355,-73.928676
-3250,chinese,42.817389,-73.926893
-3250,english,42.817373,-73.927062
-3251,english,42.81562,-73.928343
-3251,french,42.815725,-73.928355
-3251,spanish,42.815645,-73.928304
-3251,chinese (mandarin),42.815664,-73.928337
-3251,indonesian,42.815644,-73.92844
-3251,arabic,42.815655,-73.928488
-3251,javanese,42.81567,-73.928516
-3274,arabic,42.816702,-73.929284
-3274,english,42.816585,-73.929304
-3274,malay,42.816446,-73.929372
-3274,french,42.816385,-73.929367
-3280,turkish,42.81748,-73.928598
-3280,arabic,42.817397,-73.928743
-3280,english,42.817379,-73.92882
-3293,english,42.816783,-73.926855
-3293,chinese,42.816845,-73.926918
-3293,french,42.816866,-73.927032
-3293,japanese,42.816907,-73.9271
-3309,english,42.816367,-73.929387
-3309,cambodian,42.816552,-73.929303
-3309,french,42.816355,-73.929347
-3312,english,42.817119,-73.927743
-3323,hebrew,42.814799,-73.927407
-3323,arabic,42.814914,-73.927388
-3346,english,42.817366,-73.928334
-3346,german,42.817259,-73.928229
-3346,french,42.817312,-73.927908
-3347,english,42.816884,-73.927402
-3347,bengali,42.81701,-73.927357
-3347,russian,42.817101,-73.927679
-3347,spanish,42.817018,-73.927868
-3347,urdu,42.817012,-73.926842
-3347,hindi,42.817078,-73.927374
-3448,italian,42.816682,-73.929242
-3448,english,42.816628,-73.929207
-3448,french,42.816411,-73.929451
-3461,german (swiss),42.817407,-73.928614
-3461,german,42.817436,-73.928626
-3461,english,42.817324,-73.928638
-3461,french,42.817324,-73.928673
-3461,italian,42.81731,-73.928839
-3461,latin,42.817375,-73.928784
-3461,greek,42.817404,-73.928653
-3461,arabic,42.817339,-73.928833
-3463,italian,42.816626,-73.929089
-3463,french,42.816633,-73.929184
-3463,english,42.816395,-73.929318
-3463,latin,42.816459,-73.929212
-3463,ancient greek,42.81649,-73.929299
-3463,spanish,42.816393,-73.929424
-3463,german,42.816605,-73.929357
-3463,italian,42.815622,-73.92838
-3463,french,42.815632,-73.928384
-3463,english,42.815724,-73.928397
-3463,latin,42.815718,-73.928506
-3463,ancient greek,42.815702,-73.9283
-3463,spanish,42.815748,-73.928465
-3463,german,42.815627,-73.928344
-3463,italian,42.817256,-73.928785
-3463,french,42.817334,-73.928657
-3463,english,42.817251,-73.928731
-3463,latin,42.817468,-73.928719
-3463,ancient greek,42.817271,-73.928738
-3463,spanish,42.817435,-73.928665
-3463,german,42.817478,-73.928561
-3466,english,42.81741,-73.926973
-3466,french,42.817408,-73.927291
-3466,spanish,42.81738,-73.927214
-3466,german,42.817278,-73.926817
-3466,irish,42.817447,-73.927183
-3470,english,42.817252,-73.927551
-3470,spanish,42.816881,-73.927283
-3470,english,42.81714,-73.927968
-3470,spanish,42.817299,-73.927875
-3472,english,42.817324,-73.928656
-3472,spanish,42.817483,-73.928569
-3472,french,42.817412,-73.928633
-3474,english,42.815686,-73.928275
-3474,spanish,42.81568,-73.928492
-3474,turkish,42.815647,-73.928383
-3484,english,42.817416,-73.927921
-3484,arabic,42.81734,-73.927932
-3484,french,42.81774,-73.927995
-3485,english,42.81691,-73.926953
-3485,danish,42.816895,-73.926848
-3485,spanish,42.816788,-73.926888
-3486,english,42.816909,-73.928623
-3486,french,42.816483,-73.928365
-3486,russian,42.816757,-73.928058
-3486,american sign language,42.816651,-73.92821
-3491,english,42.816492,-73.928438
-3491,french,42.816806,-73.928471
-3491,spanish,42.816807,-73.928196
-3491,hebrew,42.81682,-73.928179
-3491,norwegian,42.816556,-73.92816
-3496,english,42.816843,-73.928277
-3496,spanish,42.816583,-73.928259
-3496,arabic,42.816623,-73.92845
-3497,english,42.817756,-73.92799
-3497,farsi (persian),42.81763,-73.928137
-3498,english,42.816559,-73.928292
-3498,french,42.816716,-73.928515
-3498,spanish,42.816893,-73.928045
-3498,german,42.816947,-73.92815
-3498,latin,42.816918,-73.928545
-3498,irish,42.816851,-73.928264
-3500,english,42.819152,-73.930069
-3500,italian,42.819037,-73.929943
-3500,german,42.818961,-73.929915
-3500,latin,42.819228,-73.929866
-3501,english,42.815651,-73.928441
-3501,hebrew,42.815628,-73.928352
-3501,german,42.81568,-73.928239
-3501,french,42.815704,-73.928292
-3501,classical hebrew,42.815637,-73.928374
-3501,aramaic,42.815599,-73.928342
-3501,ugaritic,42.815704,-73.928356
-3501,akkadian,42.815646,-73.928261
-3501,sumerian,42.815622,-73.928378
-3501,ancient greek,42.815687,-73.928507
-3505,english,42.817751,-73.928035
-3505,french,42.817581,-73.928057
-3505,italian,42.817788,-73.927895
-3505,german,42.817479,-73.928023
-3505,latin,42.81775,-73.927796
-3512,english,42.816423,-73.929379
-3512,german,42.816467,-73.929234
-3512,chinese,42.816622,-73.929142
-3512,spanish,42.81653,-73.929226
-3512,indonesian,42.816524,-73.92934
-3512,latin,42.816534,-73.929294
-3512,korean,42.816446,-73.929245
-3512,portuguese,42.816346,-73.929283
-3512,turkish,42.816359,-73.929299
-3512,arabic,42.816645,-73.929262
-3513,english,42.817015,-73.92715
-3513,french,42.817023,-73.927317
-3513,latin,42.817367,-73.927516
-3513,ancient greek,42.817097,-73.927353
-3513,greek,42.817111,-73.92721
-3513,italian,42.817262,-73.927504
-3513,german,42.817095,-73.92736
-3513,turkish,42.8172,-73.927749
-3513,english,42.816524,-73.929226
-3513,french,42.816556,-73.929349
-3513,latin,42.816511,-73.929416
-3513,ancient greek,42.816685,-73.929268
-3513,greek,42.816464,-73.929328
-3513,italian,42.81664,-73.929204
-3513,german,42.816438,-73.929474
-3513,turkish,42.816394,-73.929279
-3513,english,42.815719,-73.928453
-3513,french,42.815662,-73.928419
-3513,latin,42.815734,-73.928464
-3513,ancient greek,42.815701,-73.928308
-3513,greek,42.815692,-73.928466
-3513,italian,42.815652,-73.928332
-3513,german,42.815675,-73.928332
-3513,turkish,42.8157,-73.928391
-3513,english,42.817252,-73.928721
-3513,french,42.817381,-73.92872
-3513,latin,42.817482,-73.928627
-3513,ancient greek,42.817292,-73.928721
-3513,greek,42.817562,-73.928656
-3513,italian,42.817478,-73.928753
-3513,german,42.817513,-73.928635
-3513,turkish,42.817383,-73.92877
-3518,english,42.817371,-73.926822
-3518,marathi,42.81725,-73.926837
-3518,hindi,42.817363,-73.927075
-3518,french,42.817335,-73.926838
-3518,american sign language,42.817337,-73.926976
-3518,german,42.817335,-73.927102
-3518,english,42.817262,-73.928288
-3518,marathi,42.817193,-73.928284
-3518,hindi,42.81721,-73.928311
-3518,french,42.817205,-73.928214
-3518,american sign language,42.817302,-73.927873
-3518,german,42.817172,-73.92828
-3521,english,42.818994,-73.930049
-3521,latin,42.818947,-73.930161
-3521,german,42.819323,-73.929936
+Id,Language,Latitude,Longitude,Building
+3001,english,42.816539,-73.92925,Humanities Building
+3001,german,42.81643,-73.929224,Humanities Building
+3001,italian,42.816629,-73.92925,Humanities Building
+3001,french,42.816423,-73.929225,Humanities Building
+3001,polish,42.81655,-73.929312,Humanities Building
+3006,english,42.81647,-73.929407,Humanities Building
+3006,italian,42.816399,-73.929458,Humanities Building
+3006,german,42.816378,-73.929326,Humanities Building
+3006,french,42.816516,-73.929172,Humanities Building
+3006,russian,42.816572,-73.929176,Humanities Building
+3006,polish,42.816464,-73.929283,Humanities Building
+3024,english,42.816608,-73.929255,Humanities Building
+3024,russian,42.816591,-73.929182,Humanities Building
+3024,german,42.816411,-73.929302,Humanities Building
+3024,latvian,42.816545,-73.92917,Humanities Building
+3024,albanian,42.816587,-73.929227,Humanities Building
+3027,spanish,42.817348,-73.928615,Social Sciences Building
+3027,english,42.817277,-73.928863,Social Sciences Building
+3029,english,42.817335,-73.928036,Peter Irving Wold Center
+3029,french,42.817389,-73.928233,Peter Irving Wold Center
+3029,german,42.817321,-73.928118,Peter Irving Wold Center
+3029,russian,42.817171,-73.927943,Peter Irving Wold Center
+3029,latin,42.817362,-73.928011,Peter Irving Wold Center
+3030,french,42.816461,-73.92937,Humanities Building
+3030,italian,42.816462,-73.929325,Humanities Building
+3030,spanish,42.816481,-73.929185,Humanities Building
+3030,chinese,42.816508,-73.929172,Humanities Building
+3032,english,42.817495,-73.928744,Social Sciences Building
+3032,bengali,42.817329,-73.928711,Social Sciences Building
+3032,hindi,42.817298,-73.928725,Social Sciences Building
+3032,marathi,42.817216,-73.928747,Social Sciences Building
+3032,urdu,42.817351,-73.928605,Social Sciences Building
+3032,sanskrit,42.817443,-73.928787,Social Sciences Building
+3032,spanish,42.817436,-73.928602,Social Sciences Building
+3033,english,42.816868,-73.927015,Bailey Hall
+3033,french,42.816909,-73.927126,Bailey Hall
+3035,english,42.817548,-73.928695,Social Sciences Building
+3035,spanish,42.817407,-73.928582,Social Sciences Building
+3035,japanese,42.817528,-73.928727,Social Sciences Building
+3035,hindi,42.817357,-73.928698,Social Sciences Building
+3035,marathi,42.817421,-73.928605,Social Sciences Building
+3035,bengali,42.81745,-73.928699,Social Sciences Building
+3035,sanskrit,42.817321,-73.92875,Social Sciences Building
+3035,punjabi,42.817443,-73.92874,Social Sciences Building
+3035,malayalam,42.817487,-73.928727,Social Sciences Building
+3038,english,42.817364,-73.928864,Social Sciences Building
+3038,turkish,42.817271,-73.928728,Social Sciences Building
+3038,french,42.817483,-73.928667,Social Sciences Building
+3039,english,42.81738,-73.928835,Social Sciences Building
+3039,czech,42.817516,-73.92853,Social Sciences Building
+3040,english,42.817427,-73.928004,F W Olin Center
+3040,german,42.817766,-73.927921,F W Olin Center
+3040,french,42.817598,-73.928219,F W Olin Center
+3040,swedish,42.817738,-73.927797,F W Olin Center
+3041,english,42.817408,-73.928765,Social Sciences Building
+3041,farsi,42.817514,-73.928756,Social Sciences Building
+3041,french,42.817577,-73.928701,Social Sciences Building
+3041,arabic,42.817351,-73.928759,Social Sciences Building
+3042,danish,42.816809,-73.927108,Bailey Hall
+3042,english,42.816779,-73.926884,Bailey Hall
+3042,german,42.816921,-73.927068,Bailey Hall
+3043,english,42.817462,-73.928678,Social Sciences Building
+3044,english,42.817031,-73.92763,Integrated Science and Engineering Complex
+3044,italian,42.817062,-73.927179,Integrated Science and Engineering Complex
+3044,spanish,42.817209,-73.927295,Integrated Science and Engineering Complex
+3044,french,42.817066,-73.927015,Integrated Science and Engineering Complex
+3044,english,42.817393,-73.92699,Steinmetz Hall
+3044,italian,42.817319,-73.927099,Steinmetz Hall
+3044,spanish,42.817365,-73.927041,Steinmetz Hall
+3044,french,42.817285,-73.926858,Steinmetz Hall
+3045,english,42.817323,-73.928741,Social Sciences Building
+3045,spanish,42.817377,-73.92859,Social Sciences Building
+3045,hebrew,42.81728,-73.928865,Social Sciences Building
+3045,aramaic,42.8173,-73.928653,Social Sciences Building
+3046,english,42.816968,-73.928205,Schaffer Library
+3046,dutch,42.816824,-73.928477,Schaffer Library
+3046,french,42.816793,-73.92807,Schaffer Library
+3046,spanish,42.816809,-73.927986,Schaffer Library
+3046,russian,42.816587,-73.928316,Schaffer Library
+3046,chinese,42.816907,-73.928049,Schaffer Library
+3048,english,42.817222,-73.927464,Integrated Science and Engineering Complex
+3048,spanish,42.817133,-73.927369,Integrated Science and Engineering Complex
+3048,english,42.817448,-73.927249,Steinmetz Hall
+3048,spanish,42.817447,-73.927248,Steinmetz Hall
+3049,english,42.816536,-73.929347,Humanities Building
+3049,russian,42.816439,-73.929397,Humanities Building
+3049,french,42.816594,-73.929358,Humanities Building
+3049,english,42.81754,-73.928724,Social Sciences Building
+3049,russian,42.817389,-73.928668,Social Sciences Building
+3049,french,42.817231,-73.928745,Social Sciences Building
+3050,english,42.817033,-73.927779,Integrated Science and Engineering Complex
+3050,french,42.817425,-73.927491,Integrated Science and Engineering Complex
+3050,english,42.8174,-73.928117,Peter Irving Wold Center
+3050,french,42.817272,-73.928304,Peter Irving Wold Center
+3051,english,42.817268,-73.926644,Butterfield Hall
+3051,english,42.817148,-73.927272,Integrated Science and Engineering Complex
+3051,english,42.817277,-73.926836,Steinmetz Hall
+3052,english,42.816652,-73.929193,Humanities Building
+3052,spanish,42.816611,-73.929225,Humanities Building
+3053,english,42.818251,-73.929743,Feigenbaum Center for Visual Arts
+3053,german,42.818155,-73.9296,Feigenbaum Center for Visual Arts
+3053,french,42.818142,-73.929698,Feigenbaum Center for Visual Arts
+3053,italian,42.818298,-73.929738,Feigenbaum Center for Visual Arts
+3053,dutch,42.818294,-73.929677,Feigenbaum Center for Visual Arts
+3053,japanese,42.818191,-73.929853,Feigenbaum Center for Visual Arts
+3053,hawaiian,42.818356,-73.929766,Feigenbaum Center for Visual Arts
+3054,english,42.817385,-73.928266,Peter Irving Wold Center
+3054,spanish,42.817294,-73.928243,Peter Irving Wold Center
+3054,irish,42.817402,-73.92823,Peter Irving Wold Center
+3055,english,42.817297,-73.928663,Social Sciences Building
+3055,french,42.817446,-73.928686,Social Sciences Building
+3055,spanish,42.817528,-73.928681,Social Sciences Building
+3056,english,42.81889,-73.929749,Henle Dance Pavilion
+3056,spanish,42.818981,-73.929721,Henle Dance Pavilion
+3056,german,42.819044,-73.929715,Henle Dance Pavilion
+3056,english,42.819187,-73.929887,Morton and Helen Yulman Theater
+3056,spanish,42.819166,-73.93007,Morton and Helen Yulman Theater
+3056,german,42.819088,-73.929808,Morton and Helen Yulman Theater
+3057,english,42.816592,-73.929315,Humanities Building
+3057,french,42.816404,-73.929436,Humanities Building
+3057,tok pisin,42.816452,-73.929335,Humanities Building
+3057,fijian,42.816591,-73.929271,Humanities Building
+3057,english,42.815624,-73.928372,Lamont House
+3057,french,42.815769,-73.92847,Lamont House
+3057,tok pisin,42.815659,-73.928409,Lamont House
+3057,fijian,42.815683,-73.928361,Lamont House
+3058,english,42.817136,-73.92722,Integrated Science and Engineering Complex
+3058,english,42.817513,-73.92792,F W Olin Center
+3058,english,42.81738,-73.927201,Steinmetz Hall
+3059,english,42.816406,-73.929477,Humanities Building
+3059,french,42.816523,-73.929244,Humanities Building
+3059,italian,42.816552,-73.929203,Humanities Building
+3059,german,42.816639,-73.929104,Humanities Building
+3059,latin,42.816491,-73.929233,Humanities Building
+3059,spanish,42.81641,-73.929286,Humanities Building
+3060,french,42.816548,-73.929337,Humanities Building
+3060,german,42.816606,-73.929285,Humanities Building
+3060,spanish,42.816396,-73.929248,Humanities Building
+3060,swedish,42.816478,-73.929394,Humanities Building
+3061,english,42.817465,-73.928554,Social Sciences Building
+3061,german,42.817271,-73.928742,Social Sciences Building
+3062,english,42.816828,-73.927194,Bailey Hall
+3062,french,42.816978,-73.927094,Bailey Hall
+3062,dutch,42.816778,-73.926809,Bailey Hall
+3062,hindi,42.816858,-73.927176,Bailey Hall
+3062,german,42.816874,-73.927091,Bailey Hall
+3062,sanskrit,42.816748,-73.92686,Bailey Hall
+3062,latin,42.816767,-73.926903,Bailey Hall
+3062,arabic,42.816771,-73.927012,Bailey Hall
+3062,persian (classical),42.816767,-73.926902,Bailey Hall
+3062,ancient greek,42.816858,-73.926848,Bailey Hall
+3062,chinese (classical),42.816856,-73.926764,Bailey Hall
+3063,english,42.816636,-73.929133,Humanities Building
+3063,turkish,42.81659,-73.929261,Humanities Building
+3063,french,42.816614,-73.929178,Humanities Building
+3063,german,42.816548,-73.929309,Humanities Building
+3063,armenian,42.816443,-73.929407,Humanities Building
+3063,ottoman,42.816639,-73.929219,Humanities Building
+3063,kurdish,42.816458,-73.929302,Humanities Building
+3063,english,42.816854,-73.928038,Schaffer Library
+3063,turkish,42.816887,-73.928049,Schaffer Library
+3063,french,42.816897,-73.928434,Schaffer Library
+3063,german,42.816918,-73.928176,Schaffer Library
+3063,armenian,42.816887,-73.928088,Schaffer Library
+3063,ottoman,42.816702,-73.928192,Schaffer Library
+3063,kurdish,42.816758,-73.928486,Schaffer Library
+3064,english,42.817048,-73.927527,Integrated Science and Engineering Complex
+3064,spanish,42.817118,-73.92716,Integrated Science and Engineering Complex
+3064,english,42.816417,-73.929418,Humanities Building
+3064,spanish,42.816578,-73.929218,Humanities Building
+3064,english,42.817702,-73.928029,F W Olin Center
+3064,spanish,42.817745,-73.927908,F W Olin Center
+3064,english,42.817329,-73.927953,Peter Irving Wold Center
+3064,spanish,42.817244,-73.928281,Peter Irving Wold Center
+3068,english,42.81732,-73.927724,Integrated Science and Engineering Complex
+3068,german,42.817144,-73.927384,Integrated Science and Engineering Complex
+3068,swedish,42.816991,-73.927353,Integrated Science and Engineering Complex
+3068,polish,42.817218,-73.927789,Integrated Science and Engineering Complex
+3070,english,42.81569,-73.928463,Lamont House
+3070,latin,42.815695,-73.928434,Lamont House
+3070,ancient greek,42.81574,-73.928477,Lamont House
+3070,french,42.81566,-73.928522,Lamont House
+3070,german,42.815743,-73.928496,Lamont House
+3070,italian,42.815694,-73.928331,Lamont House
+3071,english,42.817443,-73.928632,Social Sciences Building
+3071,chinese,42.817436,-73.928624,Social Sciences Building
+3071,japanese,42.81743,-73.928726,Social Sciences Building
+3072,english,42.816837,-73.928094,Schaffer Library
+3073,english,42.816617,-73.929244,Humanities Building
+3073,spanish,42.816561,-73.9293,Humanities Building
+3073,portuguese (brazil),42.816703,-73.929296,Humanities Building
+3073,french,42.816702,-73.929296,Humanities Building
+3074,english,42.81653,-73.929302,Humanities Building
+3074,chinese,42.816473,-73.929291,Humanities Building
+3074,french,42.816588,-73.929309,Humanities Building
+3074,korean,42.816402,-73.929499,Humanities Building
+3074,japanese,42.816447,-73.929258,Humanities Building
+3074,english,42.819958,-73.930301,Nott-Seward Parking Lot
+3074,chinese,42.819942,-73.930371,Nott-Seward Parking Lot
+3074,french,42.819867,-73.929916,Nott-Seward Parking Lot
+3074,korean,42.820229,-73.930489,Nott-Seward Parking Lot
+3074,japanese,42.820214,-73.930545,Nott-Seward Parking Lot
+3075,english,42.816421,-73.929245,Humanities Building
+3075,english,42.817346,-73.928793,Social Sciences Building
+3076,english,42.817227,-73.928759,Social Sciences Building
+3076,french,42.817418,-73.928738,Social Sciences Building
+3076,german,42.817253,-73.928796,Social Sciences Building
+3077,english,42.81831,-73.930078,Taylor Music Center
+3077,japanese,42.818516,-73.930108,Taylor Music Center
+3078,english,42.817408,-73.928695,Social Sciences Building
+3078,spanish,42.817443,-73.928622,Social Sciences Building
+3078,portuguese,42.817473,-73.928713,Social Sciences Building
+3078,quechua,42.817442,-73.928798,Social Sciences Building
+3079,english,42.815698,-73.928262,Lamont House
+3079,german,42.815724,-73.928456,Lamont House
+3079,spanish,42.815741,-73.92844,Lamont House
+3079,french,42.815751,-73.928419,Lamont House
+3079,italian,42.815626,-73.928274,Lamont House
+3079,latin,42.815699,-73.928343,Lamont House
+3079,ancient greek,42.815641,-73.928429,Lamont House
+3079,greek,42.815687,-73.928538,Lamont House
+3081,english,42.818417,-73.929801,Taylor Music Center
+3081,danish,42.818485,-73.930012,Taylor Music Center
+3081,german,42.818368,-73.930366,Taylor Music Center
+3084,english,42.816412,-73.929272,Humanities Building
+3084,french,42.816558,-73.929305,Humanities Building
+3084,german,42.816514,-73.929349,Humanities Building
+3084,hebrew,42.81639,-73.929386,Humanities Building
+3084,latin,42.816412,-73.92939,Humanities Building
+3084,yiddish,42.816468,-73.929321,Humanities Building
+3084,latvian,42.8166,-73.929285,Humanities Building
+3085,english,42.817408,-73.928786,Social Sciences Building
+3085,spanish,42.817451,-73.928698,Social Sciences Building
+3085,portuguese,42.817271,-73.92871,Social Sciences Building
+3085,french,42.817481,-73.928659,Social Sciences Building
+3086,english,42.816982,-73.926851,Integrated Science and Engineering Complex
+3086,french,42.817191,-73.927397,Integrated Science and Engineering Complex
+3086,spanish,42.817168,-73.927573,Integrated Science and Engineering Complex
+3086,italian,42.817014,-73.927257,Integrated Science and Engineering Complex
+3086,american sign language,42.817059,-73.92756,Integrated Science and Engineering Complex
+3086,english,42.816541,-73.929266,Humanities Building
+3086,french,42.816588,-73.929335,Humanities Building
+3086,spanish,42.816565,-73.929302,Humanities Building
+3086,italian,42.81645,-73.929314,Humanities Building
+3086,american sign language,42.816538,-73.929351,Humanities Building
+3086,english,42.817332,-73.928743,Social Sciences Building
+3086,french,42.817453,-73.92868,Social Sciences Building
+3086,spanish,42.81728,-73.928917,Social Sciences Building
+3086,italian,42.817401,-73.928789,Social Sciences Building
+3086,american sign language,42.817335,-73.928626,Social Sciences Building
+3086,english,42.818028,-73.928553,Murray and Ruth Reamer Campus Center
+3086,french,42.818269,-73.928689,Murray and Ruth Reamer Campus Center
+3086,spanish,42.818039,-73.928869,Murray and Ruth Reamer Campus Center
+3086,italian,42.817898,-73.928663,Murray and Ruth Reamer Campus Center
+3086,american sign language,42.817916,-73.929094,Murray and Ruth Reamer Campus Center
+3086,english,42.816868,-73.92825,Schaffer Library
+3086,french,42.81659,-73.928251,Schaffer Library
+3086,spanish,42.816852,-73.92808,Schaffer Library
+3086,italian,42.816807,-73.928066,Schaffer Library
+3086,american sign language,42.816593,-73.928112,Schaffer Library
+3089,english,42.817444,-73.928609,Social Sciences Building
+3089,portuguese (brazil),42.817334,-73.928779,Social Sciences Building
+3089,spanish,42.817564,-73.928632,Social Sciences Building
+3089,korean,42.817456,-73.928578,Social Sciences Building
+3090,english,42.820164,-73.930602,Nott-Seward Parking Lot
+3090,french,42.819933,-73.930113,Nott-Seward Parking Lot
+3091,english,42.817361,-73.926983,Steinmetz Hall
+3091,german,42.817408,-73.927253,Steinmetz Hall
+3091,french,42.817383,-73.92715,Steinmetz Hall
+3091,spanish,42.817284,-73.926876,Steinmetz Hall
+3091,japanese,42.81748,-73.9272,Steinmetz Hall
+3091,dutch,42.817409,-73.927086,Steinmetz Hall
+3092,english,42.816867,-73.9268,Bailey Hall
+3092,spanish,42.816967,-73.927072,Bailey Hall
+3092,chinese (mandarin),42.816879,-73.927021,Bailey Hall
+3160,dutch,42.817482,-73.927879,F W Olin Center
+3160,french,42.817755,-73.928165,F W Olin Center
+3160,english,42.81743,-73.927993,F W Olin Center
+3160,thai,42.817487,-73.927888,F W Olin Center
+3160,german,42.817513,-73.928017,F W Olin Center
+3165,english,42.816432,-73.929343,Humanities Building
+3165,french,42.816565,-73.929361,Humanities Building
+3165,german,42.81665,-73.929262,Humanities Building
+3165,italian,42.816443,-73.929407,Humanities Building
+3165,spanish,42.816424,-73.929381,Humanities Building
+3165,latin,42.816426,-73.929231,Humanities Building
+3165,ancient greek,42.816655,-73.929316,Humanities Building
+3165,english,42.81568,-73.928504,Lamont House
+3165,french,42.815659,-73.928318,Lamont House
+3165,german,42.815698,-73.928409,Lamont House
+3165,italian,42.815625,-73.92839,Lamont House
+3165,spanish,42.815659,-73.928459,Lamont House
+3165,latin,42.815733,-73.928391,Lamont House
+3165,ancient greek,42.815677,-73.928373,Lamont House
+3174,english,42.817248,-73.928257,Peter Irving Wold Center
+3174,latin,42.81734,-73.927955,Peter Irving Wold Center
+3174,french,42.817338,-73.928169,Peter Irving Wold Center
+3174,spanish,42.817208,-73.927845,Peter Irving Wold Center
+3174,chinese,42.817241,-73.927918,Peter Irving Wold Center
+3174,italian,42.817414,-73.928264,Peter Irving Wold Center
+3179,hungarian,42.818435,-73.929575,Feigenbaum Center for Visual Arts
+3179,english,42.818228,-73.929724,Feigenbaum Center for Visual Arts
+3179,french,42.818459,-73.929475,Feigenbaum Center for Visual Arts
+3180,french,42.818219,-73.92979,Feigenbaum Center for Visual Arts
+3180,arabic,42.818387,-73.929743,Feigenbaum Center for Visual Arts
+3180,turkish,42.818334,-73.929641,Feigenbaum Center for Visual Arts
+3182,english,42.816781,-73.927328,Integrated Science and Engineering Complex
+3182,french,42.817043,-73.927238,Integrated Science and Engineering Complex
+3182,italian,42.81714,-73.927274,Integrated Science and Engineering Complex
+3182,spanish,42.817015,-73.927003,Integrated Science and Engineering Complex
+3192,chinese,42.816416,-73.929373,Humanities Building
+3192,english,42.816563,-73.929384,Humanities Building
+3197,korean,42.816569,-73.929283,Humanities Building
+3197,spanish,42.816455,-73.929373,Humanities Building
+3197,english,42.816633,-73.929276,Humanities Building
+3197,portuguese,42.816462,-73.929317,Humanities Building
+3197,nahuatl,42.816438,-73.929394,Humanities Building
+3197,american sign language,42.816434,-73.929322,Humanities Building
+3210,english,42.81648,-73.929346,Humanities Building
+3210,chinese,42.816474,-73.929267,Humanities Building
+3210,german,42.816467,-73.929339,Humanities Building
+3210,french,42.816484,-73.929393,Humanities Building
+3212,serer,42.816634,-73.929119,Humanities Building
+3212,wolof,42.816634,-73.92919,Humanities Building
+3212,french,42.816652,-73.929329,Humanities Building
+3212,english,42.816433,-73.929427,Humanities Building
+3212,arabic,42.81656,-73.929235,Humanities Building
+3212,spanish,42.816562,-73.929389,Humanities Building
+3231,french,42.816441,-73.929359,Humanities Building
+3231,spanish,42.816628,-73.929308,Humanities Building
+3241,english,42.816395,-73.929305,Humanities Building
+3241,chinese,42.816638,-73.929148,Humanities Building
+3241,french,42.816492,-73.929178,Humanities Building
+3241,english,42.817517,-73.928626,Social Sciences Building
+3241,chinese,42.817534,-73.928652,Social Sciences Building
+3241,french,42.817355,-73.928676,Social Sciences Building
+3250,chinese,42.817389,-73.926893,Steinmetz Hall
+3250,english,42.817373,-73.927062,Steinmetz Hall
+3251,english,42.81562,-73.928343,Lamont House
+3251,french,42.815725,-73.928355,Lamont House
+3251,spanish,42.815645,-73.928304,Lamont House
+3251,chinese (mandarin),42.815664,-73.928337,Lamont House
+3251,indonesian,42.815644,-73.92844,Lamont House
+3251,arabic,42.815655,-73.928488,Lamont House
+3251,javanese,42.81567,-73.928516,Lamont House
+3274,arabic,42.816702,-73.929284,Humanities Building
+3274,english,42.816585,-73.929304,Humanities Building
+3274,malay,42.816446,-73.929372,Humanities Building
+3274,french,42.816385,-73.929367,Humanities Building
+3280,turkish,42.81748,-73.928598,Social Sciences Building
+3280,arabic,42.817397,-73.928743,Social Sciences Building
+3280,english,42.817379,-73.92882,Social Sciences Building
+3293,english,42.816783,-73.926855,Bailey Hall
+3293,chinese,42.816845,-73.926918,Bailey Hall
+3293,french,42.816866,-73.927032,Bailey Hall
+3293,japanese,42.816907,-73.9271,Bailey Hall
+3309,english,42.816367,-73.929387,Humanities Building
+3309,cambodian,42.816552,-73.929303,Humanities Building
+3309,french,42.816355,-73.929347,Humanities Building
+3312,english,42.817119,-73.927743,Integrated Science and Engineering Complex
+3323,hebrew,42.814799,-73.927407,1246726844
+3323,arabic,42.814914,-73.927388,1246726844
+3346,english,42.817366,-73.928334,Peter Irving Wold Center
+3346,german,42.817259,-73.928229,Peter Irving Wold Center
+3346,french,42.817312,-73.927908,Peter Irving Wold Center
+3347,english,42.816884,-73.927402,Integrated Science and Engineering Complex
+3347,bengali,42.81701,-73.927357,Integrated Science and Engineering Complex
+3347,russian,42.817101,-73.927679,Integrated Science and Engineering Complex
+3347,spanish,42.817018,-73.927868,Integrated Science and Engineering Complex
+3347,urdu,42.817012,-73.926842,Integrated Science and Engineering Complex
+3347,hindi,42.817078,-73.927374,Integrated Science and Engineering Complex
+3448,italian,42.816682,-73.929242,Humanities Building
+3448,english,42.816628,-73.929207,Humanities Building
+3448,french,42.816411,-73.929451,Humanities Building
+3461,german (swiss),42.817407,-73.928614,Social Sciences Building
+3461,german,42.817436,-73.928626,Social Sciences Building
+3461,english,42.817324,-73.928638,Social Sciences Building
+3461,french,42.817324,-73.928673,Social Sciences Building
+3461,italian,42.81731,-73.928839,Social Sciences Building
+3461,latin,42.817375,-73.928784,Social Sciences Building
+3461,greek,42.817404,-73.928653,Social Sciences Building
+3461,arabic,42.817339,-73.928833,Social Sciences Building
+3463,italian,42.816626,-73.929089,Humanities Building
+3463,french,42.816633,-73.929184,Humanities Building
+3463,english,42.816395,-73.929318,Humanities Building
+3463,latin,42.816459,-73.929212,Humanities Building
+3463,ancient greek,42.81649,-73.929299,Humanities Building
+3463,spanish,42.816393,-73.929424,Humanities Building
+3463,german,42.816605,-73.929357,Humanities Building
+3463,italian,42.815622,-73.92838,Lamont House
+3463,french,42.815632,-73.928384,Lamont House
+3463,english,42.815724,-73.928397,Lamont House
+3463,latin,42.815718,-73.928506,Lamont House
+3463,ancient greek,42.815702,-73.9283,Lamont House
+3463,spanish,42.815748,-73.928465,Lamont House
+3463,german,42.815627,-73.928344,Lamont House
+3463,italian,42.817256,-73.928785,Social Sciences Building
+3463,french,42.817334,-73.928657,Social Sciences Building
+3463,english,42.817251,-73.928731,Social Sciences Building
+3463,latin,42.817468,-73.928719,Social Sciences Building
+3463,ancient greek,42.817271,-73.928738,Social Sciences Building
+3463,spanish,42.817435,-73.928665,Social Sciences Building
+3463,german,42.817478,-73.928561,Social Sciences Building
+3466,english,42.81741,-73.926973,Steinmetz Hall
+3466,french,42.817408,-73.927291,Steinmetz Hall
+3466,spanish,42.81738,-73.927214,Steinmetz Hall
+3466,german,42.817278,-73.926817,Steinmetz Hall
+3466,irish,42.817447,-73.927183,Steinmetz Hall
+3470,english,42.817252,-73.927551,Integrated Science and Engineering Complex
+3470,spanish,42.816881,-73.927283,Integrated Science and Engineering Complex
+3470,english,42.81714,-73.927968,Peter Irving Wold Center
+3470,spanish,42.817299,-73.927875,Peter Irving Wold Center
+3472,english,42.817324,-73.928656,Social Sciences Building
+3472,spanish,42.817483,-73.928569,Social Sciences Building
+3472,french,42.817412,-73.928633,Social Sciences Building
+3474,english,42.815686,-73.928275,Lamont House
+3474,spanish,42.81568,-73.928492,Lamont House
+3474,turkish,42.815647,-73.928383,Lamont House
+3484,english,42.817416,-73.927921,F W Olin Center
+3484,arabic,42.81734,-73.927932,F W Olin Center
+3484,french,42.81774,-73.927995,F W Olin Center
+3485,english,42.81691,-73.926953,Bailey Hall
+3485,danish,42.816895,-73.926848,Bailey Hall
+3485,spanish,42.816788,-73.926888,Bailey Hall
+3486,english,42.816909,-73.928623,Schaffer Library
+3486,french,42.816483,-73.928365,Schaffer Library
+3486,russian,42.816757,-73.928058,Schaffer Library
+3486,american sign language,42.816651,-73.92821,Schaffer Library
+3491,english,42.816492,-73.928438,Schaffer Library
+3491,french,42.816806,-73.928471,Schaffer Library
+3491,spanish,42.816807,-73.928196,Schaffer Library
+3491,hebrew,42.81682,-73.928179,Schaffer Library
+3491,norwegian,42.816556,-73.92816,Schaffer Library
+3496,english,42.816843,-73.928277,Schaffer Library
+3496,spanish,42.816583,-73.928259,Schaffer Library
+3496,arabic,42.816623,-73.92845,Schaffer Library
+3497,english,42.817756,-73.92799,F W Olin Center
+3497,farsi,42.81763,-73.928137,F W Olin Center
+3498,english,42.816559,-73.928292,Schaffer Library
+3498,french,42.816716,-73.928515,Schaffer Library
+3498,spanish,42.816893,-73.928045,Schaffer Library
+3498,german,42.816947,-73.92815,Schaffer Library
+3498,latin,42.816918,-73.928545,Schaffer Library
+3498,irish,42.816851,-73.928264,Schaffer Library
+3500,english,42.819152,-73.930069,Morton and Helen Yulman Theater
+3500,italian,42.819037,-73.929943,Morton and Helen Yulman Theater
+3500,german,42.818961,-73.929915,Morton and Helen Yulman Theater
+3500,latin,42.819228,-73.929866,Morton and Helen Yulman Theater
+3501,english,42.815651,-73.928441,Lamont House
+3501,hebrew,42.815628,-73.928352,Lamont House
+3501,german,42.81568,-73.928239,Lamont House
+3501,french,42.815704,-73.928292,Lamont House
+3501,classical hebrew,42.815637,-73.928374,Lamont House
+3501,aramaic,42.815599,-73.928342,Lamont House
+3501,ugaritic,42.815704,-73.928356,Lamont House
+3501,akkadian,42.815646,-73.928261,Lamont House
+3501,sumerian,42.815622,-73.928378,Lamont House
+3501,ancient greek,42.815687,-73.928507,Lamont House
+3505,english,42.817751,-73.928035,F W Olin Center
+3505,french,42.817581,-73.928057,F W Olin Center
+3505,italian,42.817788,-73.927895,F W Olin Center
+3505,german,42.817479,-73.928023,F W Olin Center
+3505,latin,42.81775,-73.927796,F W Olin Center
+3512,english,42.816423,-73.929379,Humanities Building
+3512,german,42.816467,-73.929234,Humanities Building
+3512,chinese,42.816622,-73.929142,Humanities Building
+3512,spanish,42.81653,-73.929226,Humanities Building
+3512,indonesian,42.816524,-73.92934,Humanities Building
+3512,latin,42.816534,-73.929294,Humanities Building
+3512,korean,42.816446,-73.929245,Humanities Building
+3512,portuguese,42.816346,-73.929283,Humanities Building
+3512,turkish,42.816359,-73.929299,Humanities Building
+3512,arabic,42.816645,-73.929262,Humanities Building
+3513,english,42.817015,-73.92715,Integrated Science and Engineering Complex
+3513,french,42.817023,-73.927317,Integrated Science and Engineering Complex
+3513,latin,42.817367,-73.927516,Integrated Science and Engineering Complex
+3513,ancient greek,42.817097,-73.927353,Integrated Science and Engineering Complex
+3513,greek,42.817111,-73.92721,Integrated Science and Engineering Complex
+3513,italian,42.817262,-73.927504,Integrated Science and Engineering Complex
+3513,german,42.817095,-73.92736,Integrated Science and Engineering Complex
+3513,turkish,42.8172,-73.927749,Integrated Science and Engineering Complex
+3513,english,42.816524,-73.929226,Humanities Building
+3513,french,42.816556,-73.929349,Humanities Building
+3513,latin,42.816511,-73.929416,Humanities Building
+3513,ancient greek,42.816685,-73.929268,Humanities Building
+3513,greek,42.816464,-73.929328,Humanities Building
+3513,italian,42.81664,-73.929204,Humanities Building
+3513,german,42.816438,-73.929474,Humanities Building
+3513,turkish,42.816394,-73.929279,Humanities Building
+3513,english,42.815719,-73.928453,Lamont House
+3513,french,42.815662,-73.928419,Lamont House
+3513,latin,42.815734,-73.928464,Lamont House
+3513,ancient greek,42.815701,-73.928308,Lamont House
+3513,greek,42.815692,-73.928466,Lamont House
+3513,italian,42.815652,-73.928332,Lamont House
+3513,german,42.815675,-73.928332,Lamont House
+3513,turkish,42.8157,-73.928391,Lamont House
+3513,english,42.817252,-73.928721,Social Sciences Building
+3513,french,42.817381,-73.92872,Social Sciences Building
+3513,latin,42.817482,-73.928627,Social Sciences Building
+3513,ancient greek,42.817292,-73.928721,Social Sciences Building
+3513,greek,42.817562,-73.928656,Social Sciences Building
+3513,italian,42.817478,-73.928753,Social Sciences Building
+3513,german,42.817513,-73.928635,Social Sciences Building
+3513,turkish,42.817383,-73.92877,Social Sciences Building
+3518,english,42.817371,-73.926822,Steinmetz Hall
+3518,marathi,42.81725,-73.926837,Steinmetz Hall
+3518,hindi,42.817363,-73.927075,Steinmetz Hall
+3518,french,42.817335,-73.926838,Steinmetz Hall
+3518,american sign language,42.817337,-73.926976,Steinmetz Hall
+3518,german,42.817335,-73.927102,Steinmetz Hall
+3518,english,42.817262,-73.928288,Peter Irving Wold Center
+3518,marathi,42.817193,-73.928284,Peter Irving Wold Center
+3518,hindi,42.81721,-73.928311,Peter Irving Wold Center
+3518,french,42.817205,-73.928214,Peter Irving Wold Center
+3518,american sign language,42.817302,-73.927873,Peter Irving Wold Center
+3518,german,42.817172,-73.92828,Peter Irving Wold Center
+3521,english,42.818994,-73.930049,Morton and Helen Yulman Theater
+3521,latin,42.818947,-73.930161,Morton and Helen Yulman Theater
+3521,german,42.819323,-73.929936,Morton and Helen Yulman Theater
