@@ -91,7 +91,10 @@ const BUILDING_HIGHLIGHTS = {
   });
 })();
 
-ZOOM = true; // true to display zoom controls, false otherwise
+const ZOOM = true; // true to display zoom controls, false otherwise
+
+const DEFAULT_CAMPUS_ZOOM = 16;
+const DEFAULT_INSET_ZOOM = 18;
 
 // The area visitors are allowed to see on the main campus map: [southwest corner, northeast corner]
 const campusBounds_halfWindow = L.latLngBounds(
@@ -141,7 +144,7 @@ const JAWG_ATTRIBUTION = '<a href="https://www.jawg.io?utm_medium=map&utm_source
 // ---------------------------------------------------------------------------
 const map = L.map("map", {
   center: MAP_CENTER,
-  zoom: 16,
+  zoom: DEFAULT_CAMPUS_ZOOM,
   maxZoom: 18,
   minZoom: 16,
   zoomControl: ZOOM,
@@ -168,7 +171,7 @@ L.tileLayer(JAWG_TILE_URL, {
 // ---------------------------------------------------------------------------
 const insetMap = L.map("inset-map", {
   center: KELLY_CENTER,
-  zoom: 18,
+  zoom: DEFAULT_INSET_ZOOM,
   minZoom: 18,
   maxZoom: 19,
   zoomControl: false,
@@ -489,6 +492,11 @@ function showMainPanel() {
   if (!mainPanelView || !buildingPanelView) return;
   buildingPanelView.classList.add("hidden");
   mainPanelView.classList.remove("hidden");
+
+  // Smoothly zoom out and re-center on the full campus
+  map.flyTo(MAP_CENTER, DEFAULT_CAMPUS_ZOOM, {
+    duration: 0.6
+  });
 }
 
 // Clicking anywhere on either map brings the side panel back to the main display
