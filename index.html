@@ -6,14 +6,127 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Union College Language Map</title>
 
-    <!-- Leaflet's CSS Stylesheet-->
+    <!-- Leaflet's CSS Stylesheet -->
     <link rel="stylesheet" href="https://unpkg.com/leaflet@latest/dist/leaflet.css">
+
+    <!-- Leaflet's CSS Cluster Stylesheet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
 
     <!-- Our CSS Stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+    <!-- Collapsible Side Panel (Left) -->
+    <aside id="side-panel" class="open">
+        <button id="panel-toggle" aria-label="Hide Side Panel" title="Hide Side Panel">
+            &larr;
+        </button>
+
+        <!-- 1. Main Campus View -->
+        <div id="main-panel-view" class="panel-view">
+            <div class="panel-header">
+                <h1>Union College <span>Language Map</span></h1>
+                <p class="panel-subtitle">Exploring linguistic diversity across campus</p>
+            </div>
+
+            <div class="panel-content">
+                <!-- Map Stats -->
+                <section class="panel-section stats-box">
+                    <h2>Map Overview</h2>
+                    <div class="stat-grid">
+                        <div class="stat-item">
+                            <span id="stat-total-responses" class="stat-number">--</span>
+                            <span class="stat-label">People</span>
+                        </div>
+                        <div class="stat-item">
+                            <span id="stat-unique-langs" class="stat-number">--</span>
+                            <span class="stat-label">Languages</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Interesting Facts -->
+                <section class="panel-section">
+                    <h2>Map Highlights</h2>
+                    <div class="fact-card">
+                        <p id="fact-text">
+                            Loading...
+                        </p>
+                        <button id="next-fact-btn" type="button">Next Fact &rarr;</button>
+                    </div>
+
+                    <div class="comment-block">
+                        <h3>About the Pins</h3>
+                        <p>
+                            Each pin represents a language spoken by a member of the Union community at their residence or workplace. Click any pin on the campus map—or in the Kelly Adirondack Center inset—to see which language it represents!
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Ranked Spoken Languages (Campus-Wide) -->
+                <section class="panel-section">
+                    <h2>Spoken Languages</h2>
+                    <ul id="main-languages-list" class="lang-rank-list"></ul>
+                </section>
+
+                <!-- Helpful Links -->
+                <section class="panel-section">
+                    <h2>Helpful Links</h2>
+                    <ul class="links-list">
+                        <li>
+                            <a href="https://linkedin.com/in/harrison-ganis" target="_blank" rel="noopener noreferrer">
+                                My LinkedIn
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+
+        <!-- 2. Building Detail View (hidden by default) -->
+        <div id="building-panel-view" class="panel-view hidden">
+            <div class="panel-header">
+                <h1 id="building-header-name">Building Name</h1>
+                <p class="panel-subtitle">Click anywhere on the map for campus overview</p>
+            </div>
+
+            <div class="panel-content">
+                <!-- Building Overview -->
+                <section class="panel-section stats-box">
+                    <h2>Location Overview</h2>
+                    <div class="stat-grid">
+                        <div class="stat-item">
+                            <span id="building-stat-responses" class="stat-number">--</span>
+                            <span class="stat-label">People</span>
+                        </div>
+                        <div class="stat-item">
+                            <span id="building-stat-langs" class="stat-number">--</span>
+                            <span class="stat-label">Languages</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Building Highlights -->
+                <section class="panel-section">
+                    <h2>Building Highlights</h2>
+                    <div class="fact-card">
+                        <p id="building-highlights-text">--</p>
+                        <button id="next-building-highlight-btn" class="hidden" type="button">
+                            Next Theme House &rarr;
+                        </button>
+                    </div>
+                </section>
+
+                <!-- Ranked Spoken Languages -->
+                <section class="panel-section">
+                    <h2>Spoken Languages</h2>
+                    <ul id="building-languages-list" class="lang-rank-list"></ul>
+                </section>
+            </div>
+        </div>
+    </aside>
+
     <div id="map"></div>
 
     <!-- Inset map for off-campus Kelly Adirondack Center -->
@@ -24,6 +137,9 @@
 
     <!-- Leaflet's JavaScript (creates the global L object) -->
     <script src="https://unpkg.com/leaflet@latest/dist/leaflet.js"></script>
+
+    <!-- Leaflet's JavaScript for Clusters -->
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 
     <!-- Our Javascript (after Leaflet script so our script can use L) -->
     <script src="mapScript.js"></script>
